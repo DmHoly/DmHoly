@@ -1,35 +1,22 @@
 # Mehdi
 
-**Ingénieur R&D senior : modélisation numérique, simulation et data science** · Grenoble, France
+Ingénieur R&D à Grenoble. Je simule des dispositifs (semi-conducteurs, photonique) et j'utilise le machine learning pour aller plus vite ou mieux comprendre ce que je simule.
 
-Docteur en électronique, 7+ ans en modélisation de dispositifs semi-conducteurs et photoniques, 14 brevets.
-J'utilise le machine learning pour la modélisation prédictive, l'optimisation et l'accélération de simulations.
+Ici, ce que je construis à côté du boulot. Une bonne partie est écrite avec Claude Code, ça se voit dans les commits. Je décide de ce qu'on fait, je relis et les tests tranchent.
 
-[Site et CV](https://dmholy.github.io/) · [LinkedIn](https://linkedin.com/in/mehdi-daanoune)
+[LinkedIn](https://linkedin.com/in/mehdi-daanoune) · [Wiki](https://dmholy.github.io/)
 
----
+## Jeux de société
 
-## Projets
+Des moteurs de règles complets pour pouvoir faire jouer des bots entre eux, et voir lesquels gagnent vraiment.
 
-| Projet | En bref | Stack |
-|---|---|---|
-| [**Follow**](https://github.com/DmHoly/Follow) | Suivi « façon git » pour expériences scientifiques : intention, protocole, preuves et conclusions sous forme de graphe de filiation immuable. CLI, API, interface web, docs Sphinx. | Python, Pydantic, Plotly, FastAPI |
-| [**StructureForge**](https://github.com/DmHoly/StructureForge) | Simulateur 2D de process en coupe : dépôt, gravure, planarisation, bibliothèques de matériaux et de recettes, interface web multi-vues. | Python, Shapely, FastAPI |
-| [**Agricola2P**](https://github.com/DmHoly/Agricola2P) | Moteur de règles et bots (heuristique, MCTS, RL par self-play) pour un jeu de société à 2 joueurs. | Python, NumPy |
-| [**foret_mixte**](https://github.com/DmHoly/foret_mixte) | Simulateur de *Forêt Mixte* : moteur de scoring validé sur 1700 forêts aléatoires, lignée de bots (heuristiques, MCTS, gradient boosting) et tournoi entre versions. | Python, scikit-learn |
+- **[foret_mixte](https://github.com/DmHoly/foret_mixte)** : *Forêt Mixte*. Le scoring est vérifié contre une implémentation de référence sur 1700 forêts aléatoires. Les bots vont de l'heuristique au MCTS et au gradient boosting, avec un tournoi entre toutes les versions, y compris celles qui ne marchaient pas.
+- **[Agricola2P](https://github.com/DmHoly/Agricola2P)** : *Agricola, Terre d'élevage* à deux joueurs. Bot heuristique, MCTS, et un bot appris par self-play. Le self-play naïf régresse, c'est documenté.
 
-Tous les projets ont des tests automatisés et une CI GitHub Actions.
+## Projets scientifiques
 
-## Comment je travaille
+- **[Follow](https://github.com/DmHoly/Follow)** : un « git » pour les expériences. On y note ce qu'on voulait tester, le protocole, les preuves et la conclusion, et chaque expérience validée devient un nœud d'un graphe qu'on peut brancher et comparer. Les données restent là où elles sont, Follow ne garde que les pointeurs.
 
-Je développe avec **Claude Code**, et je ne m'en cache pas : ça me fait aller plus vite. Ce qui reste de mon côté :
+## Simulation
 
-- **Cadrage et architecture** : je définis le besoin, les choix de conception et le périmètre.
-- **Validation** : tests (plus de 590 sur les projets ci-dessus), oracles de référence, revue de chaque pull request avant merge.
-- **Rigueur scientifique** : je compare, je mesure et je documente aussi les échecs (voir le README de `foret_mixte`).
-
-Les commits portant la mention `Co-Authored-By: Claude` indiquent le travail fait avec l'assistant.
-
-## Compétences
-
-`Python` · `scikit-learn` · `deep learning` · `NumPy / Pandas` · `FastAPI` · `Plotly / Dash` · `SQL / DuckDB` · `Silvaco TCAD` · `FDTD` · `Git / CI`
+- **[StructureForge](https://github.com/DmHoly/StructureForge)** : un simulateur de process en coupe 2D, dans l'esprit d'Athena mais beaucoup plus simple. On enchaîne dépôts, gravures et planarisations avec une bibliothèque de matériaux et de recettes, et on voit la structure évoluer étape par étape.

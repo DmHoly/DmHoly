@@ -6,6 +6,10 @@ Je code à deux avec Claude, ce qui m'a fait passer à la vitesse supérieure : 
 
 [Wiki](https://dmholy.github.io/)
 
+## Jeux vidéo
+
+- **[Vesti](https://github.com/DmHoly/Vesti)** : un jeu de gestion dans l'univers de Kelora. Les ruches Zhol arrivent, on a trop peu de vaisseaux, et quand un système tombe il faut choisir entre tenter de le libérer et le détruire avec ses survivants. Pour l'instant jouable par des bots, avec une carte de campagne en GIF. L'interface pour jouer soi-même est en chantier.
+
 ## Jeux de société
 
 Des moteurs de règles complets pour pouvoir faire jouer des bots entre eux, et voir lesquels gagnent vraiment.

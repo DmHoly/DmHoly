@@ -8,7 +8,7 @@ Je code à deux avec Claude, ce qui m'a fait passer à la vitesse supérieure : 
 
 ## Jeux vidéo
 
-- **[Vesti](https://github.com/DmHoly/Vesti)** : un jeu de gestion dans l'univers de Kelora. Les ruches Zhol arrivent, on a trop peu de vaisseaux, et quand un système tombe il faut choisir entre tenter de le libérer et le détruire avec ses survivants. Jouable dans le navigateur (`python -m vesti serve`), avec des bots pour comparer les stratégies.
+- **[Vesti](https://github.com/DmHoly/Vesti)** : un jeu de gestion dans l'univers de Kelora. Mille ans de guerre contre les ruches Zhol : on programme sa doctrine, on développe un arbre technologique et on regarde l'histoire se dérouler, sur une carte différente à chaque partie. Quand un système tombe, il faut choisir entre tenter de le libérer et le détruire avec ses survivants.
 
 ## Jeux de société
 

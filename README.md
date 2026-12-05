@@ -1,10 +1,10 @@
 # Mehdi
 
-Ingénieur R&D à Grenoble. Je simule des dispositifs (semi-conducteurs, photonique) et j'utilise le machine learning pour aller plus vite ou mieux comprendre ce que je simule.
+Mon GitHub, c'est mon espace de jeu. J'y code, j'y teste des idées, j'explore des trucs qui m'intriguent et je m'amuse. Pas de vitrine ni de CV ici : ce sont des projets faits parce qu'ils me plaisaient.
 
-Ici, ce que je construis à côté du boulot. Une bonne partie est écrite avec Claude Code, ça se voit dans les commits. Je décide de ce qu'on fait, je relis et les tests tranchent.
+Depuis que je peux coder avec l'IA (Claude Code surtout), je fais beaucoup plus de choses, et plus vite. Je ne le cache pas, ça se voit dans les commits. Ça me permet d'aller au bout d'idées qui seraient restées dans un coin de ma tête. Dans la vie je fais de la simulation de dispositifs et du machine learning, et ça déteint sur ce que je construis ici.
 
-[LinkedIn](https://linkedin.com/in/mehdi-daanoune) · [Wiki](https://dmholy.github.io/)
+[Wiki](https://dmholy.github.io/) · [LinkedIn](https://linkedin.com/in/mehdi-daanoune)
 
 ## Jeux de société
 

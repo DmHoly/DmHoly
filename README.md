@@ -20,3 +20,15 @@ Des moteurs de règles complets pour pouvoir faire jouer des bots entre eux, et 
 ## Simulation
 
 - **[StructureForge](https://github.com/DmHoly/StructureForge)** : un simulateur de process en coupe 2D, dans l'esprit d'Athena mais beaucoup plus simple. On enchaîne dépôts, gravures et planarisations avec une bibliothèque de matériaux et de recettes, et on voit la structure évoluer étape par étape.
+
+## Machine learning
+
+Rien de public pour l'instant.
+
+## Data
+
+Rien de public pour l'instant.
+
+## Data ops
+
+Rien de public pour l'instant.

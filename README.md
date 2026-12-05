@@ -2,7 +2,7 @@
 
 Mon GitHub, c'est l'endroit où je code pour le plaisir, où je teste des idées et où j'explore des trucs qui m'intriguent. Certains projets sont finis, d'autres sont restés à moitié, et c'est très bien comme ça.
 
-Depuis que je code avec l'IA (Claude Code surtout), je fais beaucoup plus de choses, et je ne le cache pas : ça se voit dans les commits. Ça m'aide à aller au bout d'idées qui seraient restées dans un coin de ma tête. Dans la vie je fais de la simulation de dispositifs et du machine learning, et ça déteint sur ce que je construis ici.
+Je code à deux avec Claude, ce qui m'a fait passer à la vitesse supérieure : beaucoup d'idées qui dormaient existent enfin. Dans la vie je fais de la simulation de dispositifs et du machine learning, et ça déteint sur ce que je construis ici.
 
 [Wiki](https://dmholy.github.io/) · [LinkedIn](https://linkedin.com/in/mehdi-daanoune)
 

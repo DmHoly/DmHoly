@@ -4,7 +4,7 @@ Mon GitHub, c'est l'endroit où je code pour le plaisir, où je teste des idées
 
 Je code à deux avec Claude, ce qui m'a fait passer à la vitesse supérieure : beaucoup d'idées qui dormaient existent enfin. Dans la vie je fais de la simulation de dispositifs et du machine learning, et ça déteint sur ce que je construis ici.
 
-[Wiki](https://dmholy.github.io/) · [LinkedIn](https://linkedin.com/in/mehdi-daanoune)
+[Wiki](https://dmholy.github.io/)
 
 ## Jeux de société
 

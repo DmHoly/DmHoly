@@ -21,6 +21,10 @@ Des moteurs de règles complets pour pouvoir faire jouer des bots entre eux, et 
 
 - **[Follow](https://github.com/DmHoly/Follow)** : un « git » pour les expériences. On y note ce qu'on voulait tester, le protocole, les preuves et la conclusion, et chaque expérience validée devient un nœud d'un graphe qu'on peut brancher et comparer. Les données restent là où elles sont, Follow ne garde que les pointeurs.
 
+## Framework
+
+- **[µKernel](https://github.com/DmHoly/microkernel)** : un petit noyau Python (FastAPI, front en JS natif) pour construire un logiciel par composition plutôt que de le recoder à chaque fois. Un produit est une configuration : on active des modules installables (une branche comme Data ou Projects, des feuilles comme Regression ou Kanban), on choisit un thème, et le noyau résout les dépendances, branche les services et affiche l'interface. Le dépôt contient une démo animée et trois exemples prêts à lancer.
+
 ## Simulation
 
 - **[StructureForge](https://github.com/DmHoly/StructureForge)** : un simulateur de process en coupe 2D, dans l'esprit d'Athena mais beaucoup plus simple. On enchaîne dépôts, gravures et planarisations avec une bibliothèque de matériaux et de recettes, et on voit la structure évoluer étape par étape.
